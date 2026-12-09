@@ -216,8 +216,8 @@ importers:
         specifier: 15.8.0
         version: 15.8.0
       textlint-rule-preset-smarthr:
-        specifier: 1.38.4
-        version: 1.38.4
+        specifier: 1.39.0
+        version: 1.39.0
     devDependencies:
       '@praha/oxlint-config-react':
         specifier: 1.0.3
@@ -4601,8 +4601,8 @@ packages:
   textlint-rule-no-nfd@2.0.2:
     resolution: {integrity: sha512-lIUvcQ+wqtConpPQU2YwEJl2dRcRyyrxPYZ3V76UwnkVg++XPLIrE5mLDgyNE/UIQ34e/KitJfMLqKWvnkFbNQ==}
 
-  textlint-rule-preset-smarthr@1.38.4:
-    resolution: {integrity: sha512-yGFP2ZrvUsejjUXwSSRDnWvFpK99OWMVLOUpVzRMAke8MLeBfASnRxzBvYvDRflk2DXbS6WmlTl6/eKSx+D58g==}
+  textlint-rule-preset-smarthr@1.39.0:
+    resolution: {integrity: sha512-11QRIeRGWHNvhwblvF/kxwiNs7fqzkutdKkDo33PvBy4KW86trJ8ZCAq9ISOzOqO6xs+K91cx6+uWNqT+G0Geg==}
 
   textlint-rule-prh@5.3.0:
     resolution: {integrity: sha512-gdod+lL1SWUDyXs1ICEwvQawaSshT3mvPGufBIjF2R5WFPdKQDMsiuzsjkLm+aF+9d97dA6pFsiyC8gSW7mSgg==}
@@ -10012,7 +10012,7 @@ snapshots:
       match-index: 1.0.4
       textlint-rule-helper: 2.6.0
 
-  textlint-rule-preset-smarthr@1.38.4:
+  textlint-rule-preset-smarthr@1.39.0:
     dependencies:
       '@textlint-rule/textlint-rule-no-unmatched-pair': 2.0.4
       '@textlint-rule/textlint-rule-pattern': 2.0.3

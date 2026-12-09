@@ -32,7 +32,7 @@
     "react-dom": "19.3.1",
     "recharts": "3.11.3",
     "textlint": "15.8.0",
-    "textlint-rule-preset-smarthr": "1.38.4"
+    "textlint-rule-preset-smarthr": "1.39.0"
   },
   "devDependencies": {
     "@praha/oxlint-config-react": "1.0.3",
