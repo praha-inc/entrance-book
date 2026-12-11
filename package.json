@@ -41,7 +41,7 @@
     "@tsconfig/strictest": "2.0.9",
     "@types/node": "26.6.11",
     "@types/react": "19.3.3",
-    "oxlint": "1.96.0",
+    "oxlint": "1.97.0",
     "oxlint-tsgolint": "7.0.2009",
     "pagefind": "1.6.0",
     "textlint-filter-rule-allowlist": "4.0.0",
