@@ -250,8 +250,8 @@ importers:
         specifier: 4.0.0
         version: 4.0.0(textlint@15.8.0)
       textlint-plugin-mdx:
-        specifier: 1.1.0
-        version: 1.1.0(typescript@6.0.3)
+        specifier: 1.1.1
+        version: 1.1.1
       typescript:
         specifier: 6.0.3
         version: 6.0.3
@@ -4530,10 +4530,8 @@ packages:
     peerDependencies:
       textlint: '>= 9.0.0'
 
-  textlint-plugin-mdx@1.1.0:
-    resolution: {integrity: sha512-iEeQO5wW7X0TKChILS45FoPW/e9wrQp8gypAmNTg4DdgYgU3gWT+MbSIshvujD2roCFYVyh2TouZBlsckOYVAA==}
-    peerDependencies:
-      typescript: ^5.0.0
+  textlint-plugin-mdx@1.1.1:
+    resolution: {integrity: sha512-9MF8eNgIu55mks+Z+ZmL/JdBtcQxBr0LQju1+Q+SGt+JGam2LZpOdWxUS371hgEulCRfSbCZT8NZZB11s+xJLQ==}
 
   textlint-rule-helper@2.6.0:
     resolution: {integrity: sha512-xmMYSJKI/LVKyEcda275/PyqR3NbHQwWGO+DOQuE7fOhZenaonV9ocptW7/Qj4vwI52YRyOYzTdqPi3oG5vOXA==}
@@ -9878,9 +9876,7 @@ snapshots:
       js-yaml: 4.3.3
       textlint: 15.8.0
 
-  textlint-plugin-mdx@1.1.0(typescript@6.0.3):
-    dependencies:
-      typescript: 6.0.3
+  textlint-plugin-mdx@1.1.1: {}
 
   textlint-rule-helper@2.6.0:
     dependencies:
