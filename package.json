@@ -45,7 +45,7 @@
     "oxlint-tsgolint": "7.1.2000",
     "pagefind": "1.6.0",
     "textlint-filter-rule-allowlist": "4.0.0",
-    "textlint-plugin-mdx": "1.1.0",
+    "textlint-plugin-mdx": "1.1.1",
     "typescript": "6.0.3"
   },
   "packageManager": "pnpm@12.31.0"
